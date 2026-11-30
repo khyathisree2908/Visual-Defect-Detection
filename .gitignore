@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+Dataset/
+*.ckpt
+*.pth
+*.pt
+results/**/runtime/
+results/**/weights/
+lightning_logs/
+*.tmp
+*.log
+.env
+.streamlit/secrets.toml

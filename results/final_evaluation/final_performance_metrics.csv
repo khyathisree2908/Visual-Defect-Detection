@@ -1,0 +1,4 @@
+Category,Total Images,Decided Images,Held Images,Failed Images,Decision Coverage (%),Accuracy (%),Precision (%),Recall (%),F1 Score (%),False Rejection Rate (%),False Acceptance Rate (%),Correct Decisions / All Images (%),True Negative,False Positive,False Negative,True Positive,Image AUROC (%),Average Inference Time (s),Average Total Time (s)
+bottle,20,20,0,0,100.0,100.0,100.0,100.0,100.0,0.0,0.0,100.0,10,0,0,10,100.0,0.9268813599992427,1.2929169650014956
+screw,20,19,1,0,95.0,84.21052631578947,80.0,88.88888888888889,84.21052631578947,20.0,11.11111111111111,80.0,8,2,1,8,93.0,1.209865139998874,1.4908040000002074
+custom_bottle,40,40,0,0,100.0,92.5,94.73684210526315,90.0,92.3076923076923,5.0,10.0,92.5,19,1,2,18,97.50000000000001,0.3600715849999688,0.4470695475003595

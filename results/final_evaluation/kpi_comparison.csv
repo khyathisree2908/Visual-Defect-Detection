@@ -1,0 +1,22 @@
+Category,KPI,Target,Achieved,Status
+bottle,Accuracy (%),>= 95,100.0,ACHIEVED
+bottle,Precision (%),>= 90,100.0,ACHIEVED
+bottle,Recall (%),>= 95,100.0,ACHIEVED
+bottle,F1 Score (%),>= 90,100.0,ACHIEVED
+bottle,Image AUROC (%),>= 95,100.0,ACHIEVED
+bottle,False Rejection Rate (%),<= 5,0.0,ACHIEVED
+bottle,Average Inference Time (s),<= 1,0.9268813599992427,ACHIEVED
+screw,Accuracy (%),>= 95,84.21052631578947,NOT ACHIEVED
+screw,Precision (%),>= 90,80.0,NOT ACHIEVED
+screw,Recall (%),>= 95,88.88888888888889,NOT ACHIEVED
+screw,F1 Score (%),>= 90,84.21052631578947,NOT ACHIEVED
+screw,Image AUROC (%),>= 95,93.0,NOT ACHIEVED
+screw,False Rejection Rate (%),<= 5,20.0,NOT ACHIEVED
+screw,Average Inference Time (s),<= 1,1.209865139998874,NOT ACHIEVED
+custom_bottle,Accuracy (%),>= 95,92.5,NOT ACHIEVED
+custom_bottle,Precision (%),>= 90,94.73684210526315,ACHIEVED
+custom_bottle,Recall (%),>= 95,90.0,NOT ACHIEVED
+custom_bottle,F1 Score (%),>= 90,92.3076923076923,ACHIEVED
+custom_bottle,Image AUROC (%),>= 95,97.50000000000001,ACHIEVED
+custom_bottle,False Rejection Rate (%),<= 5,5.0,ACHIEVED
+custom_bottle,Average Inference Time (s),<= 1,0.3600715849999688,ACHIEVED

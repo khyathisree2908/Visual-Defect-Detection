@@ -1,0 +1,2 @@
+Category,Test Images,Accuracy,Precision,Recall,F1 Score,Image AUROC,Mean IoU,Mean Dice,Mean Defective Image Pixel AUROC,False Rejection Rate,False Acceptance Rate,Average Prediction Time
+screw,60,93.33333333333333,92.5925925925926,100.0,96.15384615384616,93.0,19.820951440686816,30.851144542010463,98.5077471563894,40.0,0.0,1.2337480966659011
